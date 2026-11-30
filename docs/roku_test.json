@@ -47,6 +47,12 @@
             "releaseDate": "2026-04-15",
             "genres": [
                 "law"
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
             ]
         },
         {
@@ -88,6 +94,12 @@
             "releaseDate": "2026-09-24",
             "genres": [
                 "law"
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
             ]
         },
         {
@@ -129,6 +141,12 @@
             "releaseDate": "2025-12-12",
             "genres": [
                 "law"
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
             ]
         },
         {
@@ -170,6 +188,12 @@
             "releaseDate": "2025-12-12",
             "genres": [
                 "law"
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
             ]
         },
         {
@@ -211,6 +235,12 @@
             "releaseDate": "2025-12-12",
             "genres": [
                 "law"
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
             ]
         },
         {
@@ -252,6 +282,12 @@
                     "languages": [
                         "en"
                     ]
+                }
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
                 }
             ]
         },
@@ -295,6 +331,12 @@
                         "en"
                     ]
                 }
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
             ]
         },
         {
@@ -336,6 +378,12 @@
                     "languages": [
                         "en"
                     ]
+                }
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
                 }
             ]
         },
@@ -379,6 +427,12 @@
                         "en"
                     ]
                 }
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
             ]
         },
         {
@@ -420,6 +474,12 @@
                     "languages": [
                         "en"
                     ]
+                }
+            ],
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
                 }
             ]
         },
@@ -481,7 +541,13 @@
             ],
             "durationInSeconds": 2584,
             "releaseDate": "2026-04-15",
-            "releaseYear": 2026
+            "releaseYear": 2026,
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
+            ]
         },
         {
             "id": "213459",
@@ -541,7 +607,13 @@
             ],
             "durationInSeconds": 2580,
             "releaseDate": "2026-09-24",
-            "releaseYear": 2026
+            "releaseYear": 2026,
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
+            ]
         },
         {
             "id": "213466",
@@ -601,7 +673,13 @@
             ],
             "durationInSeconds": 2580,
             "releaseDate": "2025-12-12",
-            "releaseYear": 2025
+            "releaseYear": 2025,
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
+            ]
         },
         {
             "id": "213474",
@@ -661,7 +739,13 @@
             ],
             "durationInSeconds": 1205,
             "releaseDate": "2025-12-12",
-            "releaseYear": 2025
+            "releaseYear": 2025,
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
+            ]
         },
         {
             "id": "213525",
@@ -721,7 +805,13 @@
             ],
             "durationInSeconds": 1229,
             "releaseDate": "2025-12-12",
-            "releaseYear": 2025
+            "releaseYear": 2025,
+            "advisoryRatings": [
+                {
+                    "value": "TV-14",
+                    "source": "USA_PR"
+                }
+            ]
         }
     ]
 }
